@@ -1,0 +1,7 @@
+﻿  PR081ITUNITTEST.cpp
+E:\Документи\навчання\Pr8.x\PR081\PR081IT\PR081IT\PR081IT.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/PR081ITUNITTEST.cpp')
+      E:\Документи\навчання\Pr8.x\PR081\PR081IT\PR081IT\PR081IT.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+  PR081ITUNITTEST.vcxproj -> E:\Документи\навчання\Pr8.x\PR081\PR081IT\PR081IT\x64\Debug\PR081ITUNITTEST.dll
