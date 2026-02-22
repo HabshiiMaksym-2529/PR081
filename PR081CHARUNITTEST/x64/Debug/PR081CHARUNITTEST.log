@@ -1,0 +1,8 @@
+﻿  PR081CHARUNITTEST.cpp
+E:\Документи\навчання\Pr8.x\PR081\PR081CHAR\PR081CHAR\PR081CHAR.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/PR081CHARUNITTEST.cpp')
+      E:\Документи\навчання\Pr8.x\PR081\PR081CHAR\PR081CHAR\PR081CHAR.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+     Creating library E:\Документи\навчання\Pr8.x\PR081\PR081CHAR\PR081CHAR\x64\Debug\PR081CHARUNITTEST.lib and object E:\Документи\навчання\Pr8.x\PR081\PR081CHAR\PR081CHAR\x64\Debug\PR081CHARUNITTEST.exp
+  PR081CHARUNITTEST.vcxproj -> E:\Документи\навчання\Pr8.x\PR081\PR081CHAR\PR081CHAR\x64\Debug\PR081CHARUNITTEST.dll
